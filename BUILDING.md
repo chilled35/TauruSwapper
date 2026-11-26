@@ -72,8 +72,7 @@ You should see at least one line starting with **`10.`**, for example
 
 ## Step 2: Download the source code from GitHub
 
-Go to the TauruSwapper page on GitHub. (Whoever gave you TauruSwapper will have sent you the link.
-It looks like `https://github.com/<someone>/<name>`.)
+Go to the TauruSwapper page on GitHub: **https://github.com/chilled35/TauruSwapper**
 
 ### Option A: download a ZIP (easiest, nothing else to install)
 
@@ -97,10 +96,10 @@ It looks like `https://github.com/<someone>/<name>`.)
 ### Option B: use Git (if you already have Git installed)
 
 ```powershell
-git clone https://github.com/<someone>/<name>.git C:\TauruSwapper-src
+git clone https://github.com/chilled35/TauruSwapper.git C:\TauruSwapper-src
 ```
 
-(Swap in the real link.) Your folder for step 3 is then simply `C:\TauruSwapper-src`.
+Your folder for step 3 is then simply `C:\TauruSwapper-src`.
 
 ---
 
