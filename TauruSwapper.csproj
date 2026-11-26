@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- for System.Windows.Automation (driving the Settings app); no WPF windows are used -->
+    <UseWPF>true</UseWPF>
+    <!-- No TauruSwapper.exe: the app is started with "dotnet TauruSwapper.dll" -->
+    <UseAppHost>false</UseAppHost>
+    <AssemblyName>TauruSwapper</AssemblyName>
+    <RootNamespace>TauruSwapper</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- the publish folder and the vendored virgo source live next to the csproj; keep them out of the project -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);out/**;third_party/**</DefaultItemExcludes>
+    <Product>TauruSwapper</Product>
+    <Description>Per-monitor virtual desktops for Windows with macOS-style touchpad gestures</Description>
+    <Copyright>Copyright (c) 2026 TauruSwapper contributors. Window management adapted from virgo, Copyright (c) 2013 Michael Henke (MIT).</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UseWPF drops System.IO from the implicit usings -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the licence (with the original copyright notice) and credits travel with the app -->
+    <!-- both already sit next to the csproj, so they are in the default None items: Update, not Include -->
+    <None Update="LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="README.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
